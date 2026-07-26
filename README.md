@@ -73,6 +73,9 @@ The dataset covers all transactions of a UK-based, non-store online retailer bet
 
 ---
 
+<img width="2177" height="1539" alt="cohort_retention_heatmap" src="https://github.com/user-attachments/assets/866a5054-905d-4182-8043-e3f4c61663fa" />
+
+
 ## 3. Technology Stack
 
 | Tool | Role | Notes |
@@ -175,6 +178,7 @@ Customer-Lifecycle-and-Revenue-Intelligence-System/
 Each stage is self-contained. The Python notebook produces clean CSVs that the SQL layer consumes. The SQL layer produces analytically validated exports that Power BI consumes. No raw data enters Power BI directly.
 
 ---
+<img width="2085" height="734" alt="monthly_revenue_trend" src="https://github.com/user-attachments/assets/8304274c-1186-4b20-a17f-e2e80dcebfa8" />
 
 ## 6. Stage 1: Python Data Preprocessing
 
